@@ -1,2 +1,3 @@
 merhaba git
 buda ikinci satır olacak
+burası sadece Premium özellikler barındırır
