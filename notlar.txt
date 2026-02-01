@@ -1,1 +1,2 @@
 merhaba git
+buda ikinci satır olacak
